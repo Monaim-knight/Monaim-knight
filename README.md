@@ -1,155 +1,56 @@
-# Islam Md Monaim
+Islam Md Monaim
 
-### Data Analyst | Marketing, Customer & Economic Analytics
+Data Analyst & Business Development | SQL · MySQL · R · Python · Tableau | Marketing, Commercial & Economic Analytics
 
-I am a data analyst based in Germany, using **SQL, R, Python, MySQL, and Tableau** to transform complex data into clear, decision-oriented insights.
+🌐 Portfolio: islammonaim.me · LinkedIn: linkedin.com/in/md-monaim-islam-295928161 · Email: monaimk07@gmail.com
 
-My analytical work focuses on the full journey from **business problem definition and data quality to statistical analysis, forecasting, experimentation, visualization, and business recommendations**.
-My background combines **data analytics and international trade**, allowing me to work across commercial analytics, customer behavior, marketing performance, experimentation, forecasting, and economic analysis.
+I am a Berlin-based Data Analyst and commercial problem-solver transforming raw business and economic datasets into reliable data models, statistical evaluations, forecasts, and executive Tableau dashboards.
 
----
+My perspective combines hands-on commercial ownership (co-founding a cross-border e-commerce venture and helping scale an operation in South Korea from 1 to 5 branches across ~20 sellers) with academic training in International Trade (M.A., Ajou University — Dean's Award) and Data Science & Policy (M.Sc., Martin Luther University Halle-Wittenberg).
 
-## Featured Analytics Projects
+Flagship Analytics Projects
+1. PuzzlePop — Mobile Game Marketing Analytics & A/B Experimentation
 
-### PuzzlePop Marketing Analytics
+Business question: How should a mobile-game business allocate paid acquisition budget across five channels and decide whether to roll out a new onboarding flow?
 
-**Business question:** How should a mobile-game business evaluate marketing performance, allocate acquisition resources, and make an evidence-based experiment decision?
+Analyzed 188,820 ad delivery rows and 102,941 installs across 5 paid channels + organic ($105.0K spend, $1.15 blended CPI, 73.65% observed ROAS), identifying TikTok Ads as ROAS leader (88.58%) and Google App Campaigns as top player-quality channel ($1.17 ARPU, 6.01% payer rate).
+Evaluated an onboarding A/B experiment (n = 40,988): tutorial completion improved +2.48 pp (Z = 5.70, 95% CI [+1.63, +3.33] pp), while revenue per participant fell -9.28%, supporting a disciplined recommendation for continued controlled testing instead of full rollout.
+Delivered governed MySQL views and 3 interactive Tableau dashboards (Marketing Overview, Campaign & Creative Optimization, Experiment Decision).
+Stack: R · MySQL · SQL · Tableau · A/B Testing
+2. Cost-Sensitive Card-Not-Present Fraud Detection & Review Triage
 
-An end-to-end marketing analytics project covering:
+Business question: How can an e-commerce fraud team prioritize manual reviews to minimize total financial loss (missed fraud + review cost) without temporal leakage?
 
-- Paid acquisition across five marketing channels
-- Campaign and creative performance
-- Funnel and customer behavior analysis
-- Retention and monetization
-- A/B test evaluation
-- Data cleaning and quality validation
-- MySQL analytical workflows
-- Three stakeholder-focused Tableau dashboards
-- Business recommendations based on analytical findings
+Engineered 20 strictly point-in-time features over a 120-day transaction book with chronological Train / Validation / Locked-Test splits and automated pytest validation.
+On 39,217 locked-test transactions, validation-selected histogram gradient boosting captured 93.2% of fraudulent value (80.6% recall, 51.3% precision) at 13.3 reviews/day, reducing modelled loss from $43,259 to $6,138 (-$37,121 / -85.8%).
+Stack: Python · scikit-learn · Logistic Calibration · Pytest
+3. Germany Export Competitiveness — 5-Year Global Trade Forecast (2025–2029)
 
-**Core tools:** R · MySQL · SQL · Tableau · Statistical Analysis
----
+Business question: How might Germany's global competitive position across four strategic HS2 export sectors evolve through 2029 compared to the USA and China?
 
-### Germany Export Competitiveness Analytics & Forecasting
+Evaluated Naive, Drift, and ETS time-series forecasts across Pharmaceuticals, Machinery, Electrical Equipment, and Vehicles, projecting a ~$910.5B combined 2029 portfolio (~3.83% avg. growth; Vehicles ~8.07%, ~$315.2B, projected Rank #1).
+Built MySQL analytical/forecast tables and 3 interconnected Tableau dashboards with parameter-driven sector deep dives and QA validation sheets.
+Stack: R · MySQL · Time-Series Forecasting (ETS) · Tableau
+4. Germany Energiewende — Energy Market Concentration & Social Impact (2013–2023)
 
-**Business question:** How might Germany's competitive position across four strategically important export sectors evolve through 2029?
+Business question: How have Germany's renewable-electricity expansion and market concentration evolved alongside household electricity affordability across Europe?
 
-An end-to-end international trade analytics project combining:
-
-- Historical trade-data validation
-- HS2 product-group analysis
-- Global competitive benchmarking
-- Feature engineering
-- Time-series preparation
-- Naive, Drift, and ETS forecast evaluation
-- 2025-2029 forecasting
-- Competitive-position analysis
-- MySQL analytical data preparation
-- Three interconnected Tableau dashboards
-- Sector-level interactive analysis
-
-The analysis focuses on four strategic HS2 product groups:
-
-- Pharmaceutical products
-- Machinery and mechanical appliances
-- Electrical machinery and equipment
-- Vehicles and parts
-
-**Core tools:** R · MySQL · Time-Series Forecasting · Tableau
----
-
-## How I Approach Analytics
-
-I structure analytical work around six questions:
-
-### 1. What decision are we trying to support?
-
-Define the business problem before choosing a technical method.
-
-### 2. Can the data be trusted?
-
-Examine data provenance, completeness, consistency, duplicates, missing values, definitions, and analytical limitations.
-
-### 3. What analytical method fits the question?
-
-Choose SQL, descriptive analysis, statistical testing, forecasting, experimentation, or other methods based on the problem rather than tool preference.
-
-### 4. How do we know the result is reliable?
-
-Validate transformations, assumptions, model performance, calculations, and dashboard outputs.
-
-### 5. What does the result mean for the stakeholder?
-
-Translate technical outputs into understandable findings, uncertainty, risks, and business implications.
-
-### 6. What should happen next?
-
-Turn the evidence into a recommendation, decision, or clearly defined next investigation.
----
-
-## Technical Toolkit
-
-### Data Analysis
-**SQL · R · Python · Statistical Analysis · Experimentation · Forecasting**
-
-### Databases & Data Preparation
-**MySQL · BigQuery · Data Cleaning · Data Transformation · Data Modeling**
-
-### Business Intelligence & Visualization
-**Tableau · KPI Development · Dashboard Design · Analytical Storytelling**
-
-### Business Analytics
-**Marketing Analytics · Customer Analytics · Funnel Analysis · Cohort Analysis · Campaign Performance · A/B Testing**
-
-### Statistical & Economic Analysis
-**Regression · Hypothesis Testing · Time-Series Analysis · Competitive Benchmarking · International Trade Analysis**
----
-
-## Domain & Academic Background
-
-My analytical perspective is supported by studies in **Data Science & Policy** and a master's-level academic background in **International Trade**.
-
-This combination helps me connect statistical and technical methods with the economic and commercial context behind the data.
-
----
-
-## What My Portfolio Demonstrates
-
-Rather than treating analytics as a collection of tools, my projects emphasize:
-
-- Business and problem framing
-- Data provenance and quality
-- Reproducible analytical workflows
-- SQL and data modeling
-- Statistical reasoning
-- Forecast and model evaluation
-- Experimentation
-- Validation and quality assurance
-- Interactive dashboard development
-- Decision-oriented communication
-- Analytical limitations and uncertainty
----
-
-## Current Focus
-
-I am continuing to deepen my capabilities in:
-
-- Marketing and product analytics
-- Customer analytics
-- Business intelligence
-- Experimentation and causal thinking
-- Forecasting and statistical analysis
-- Reproducible analytical engineering
-- Responsible use of AI in analytics
-
-I am particularly interested in **Data Analyst, Marketing Analytics, Product Analytics, Business Intelligence, and Digital Analytics opportunities in Germany**.
-
----
-
-## Connect
-
-**LinkedIn:**  
-https://www.linkedin.com/in/md-monaim-islam-295928161/
-
-**GitHub:**  
-https://github.com/Monaim-knight
+Automated ingestion of 8 official Eurostat API datasets into a balanced 36-country panel (396 rows × 47 cols) with SHA-256 provenance manifests, pytest contract tests, MySQL 8.0 staging/views, an executive Tableau dashboard, and a reproducible LaTeX report.
+Quantified Germany's +26.7 pp renewable share rise, -16.9 pp generation concentration drop, +39.5% household electricity price rise, and +1.6 pp widening energy-hardship gap for low-income households (2021–2023).
+Stack: Python · R · MySQL 8.0 · Eurostat API · Tableau · Pytest · LaTeX
+How I Approach Analytics
+Decision First: Frame the business decision, KPIs, and guardrails before selecting a method.
+Data Provenance & QA: Audit grain, keys, duplicates, missingness, and leakage before modeling.
+Method Fit: Apply SQL, statistical testing, forecasting, or ML matched to the question — not tool preference.
+Validation: Cross-check transformations, assumptions, calibration, and dashboard totals.
+Actionable Communication: Translate analytical findings, uncertainty, and trade-offs into clear stakeholder recommendations.
+Technical Toolkit
+Programming & Databases: SQL · MySQL · R (tidyverse, forecasting) · Python (pandas, scikit-learn, pytest)
+BI & Visualization: Tableau · Microsoft Excel · IBM SPSS · Google Analytics
+Analytics Domains: Marketing & Campaign Analytics (ROAS, CPI, CAC, CLV) · Funnel & Cohort Analysis · A/B Experimentation · Time-Series Forecasting · Unit Economics · Trade & Economic Analysis
+Connect
+Portfolio Website: islammonaim.me
+LinkedIn: linkedin.com/in/md-monaim-islam-295928161
+Kaggle: kaggle.com/monaimk
+ORCID: orcid.org/0009-0009-0151-9641
+Email: monaimk07@gmail.com
