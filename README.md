@@ -49,4 +49,22 @@ My perspective combines **hands-on commercial ownership** (co-founding a cross-b
 2. **Data Provenance & QA:** Audit grain, keys, duplicates, missingness, and leakage before modeling.
 3. **Method Fit:** Apply SQL, statistical testing, forecasting, or ML matched to the question — not tool preference.
 4. **Validation:** Cross-check transformations, assumptions, calibration, and dashboard totals.
-5. **Actionable Communication:** Translate analytical findings
+5. **Actionable Communication:** Translate analytical findings, uncertainty, and trade-offs into clear stakeholder recommendations.
+
+---
+
+## Technical Toolkit
+
+- **Programming & Databases:** SQL · MySQL · R (`tidyverse`, forecasting) · Python (`pandas`, `scikit-learn`, `pytest`)
+- **BI & Visualization:** Tableau · Microsoft Excel · IBM SPSS · Google Analytics
+- **Analytics Domains:** Marketing & Campaign Analytics (ROAS, CPI, CAC, CLV) · Funnel & Cohort Analysis · A/B Experimentation · Time-Series Forecasting · Unit Economics · Trade & Economic Analysis
+
+---
+
+## Connect
+
+- **Portfolio Website:** [islammonaim.me](https://islammonaim.me)
+- **LinkedIn:** [linkedin.com/in/md-monaim-islam-295928161](https://www.linkedin.com/in/md-monaim-islam-295928161/)
+- **Kaggle:** [kaggle.com/monaimk](https://www.kaggle.com/monaimk)
+- **ORCID:** [orcid.org/0009-0009-0151-9641](https://orcid.org/0009-0009-0151-9641)
+- **Email:** monaimk07@gmail.com
