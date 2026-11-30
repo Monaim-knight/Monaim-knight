@@ -2,7 +2,7 @@
 
 **Data Analyst & Business Development | SQL · MySQL · R · Python · Tableau | Marketing, Commercial & Economic Analytics**
 
-🌐 **Portfolio:** [islammonaim.me](https://islammonaim.me) · **LinkedIn:** [linkedin.com/in/md-monaim-islam-295928161](https://www.linkedin.com/in/md-monaim-islam-295928161/) · **Email:** monaimk07@gmail.com
+🌐 **Portfolio:** [islammonaim.me](https://islammonaim.me) · **LinkedIn:** [linkedin.com/in/md-monaim-islam-295928161](https://www.linkedin.com/in/islam-md-monaim/) · **Email:** monaimk07@gmail.com
 
 I am a Berlin-based Data Analyst and commercial problem-solver transforming raw business and economic datasets into reliable data models, statistical evaluations, forecasts, and executive Tableau dashboards.
 
